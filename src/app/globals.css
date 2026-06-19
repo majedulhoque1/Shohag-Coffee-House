@@ -1,0 +1,58 @@
+@import "tailwindcss";
+
+:root {
+  --background: #FDF9F5;
+  --foreground: #2D1A13;
+  --primary: #2D1A13;
+  --accent: #8B5A43;
+  --accent-light: #A67B5B;
+  --card-bg: #FAF6F0;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-primary: var(--primary);
+  --color-accent: var(--accent);
+  --color-accent-light: var(--accent-light);
+  --color-card-bg: var(--card-bg);
+  
+  --font-chewy: var(--font-chewy);
+  --font-caveat: var(--font-caveat);
+  --font-outfit: var(--font-outfit);
+}
+
+/* Custom shadows */
+.shadow-soft {
+  box-shadow: 0 10px 30px rgba(139, 90, 67, 0.08);
+}
+
+.shadow-card-hover {
+  box-shadow: 0 20px 40px rgba(139, 90, 67, 0.12);
+}
+
+/* Smooth scroll behavior */
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-outfit), sans-serif;
+}
+
+/* Hide scrollbar for aesthetics */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #FDF9F5;
+}
+::-webkit-scrollbar-thumb {
+  background: #E8DFD8;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #D5C8BD;
+}
